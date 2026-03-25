@@ -18,7 +18,7 @@ const PersonForm = ({ onPersonAdded }) => {
   
   const onSubmit = async (values) => {
     try {
-      await axios.post('http://localhost:8080/api/persons', values);
+      await axios.post('http://localhost:8090/api/persons', values);
       alert('Person saved');
       onPersonAdded(); 
     } catch (error) {
